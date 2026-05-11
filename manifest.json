@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Stealth AI Assistant",
+  "version": "1.0",
+  "description": "An invisible, real-time AI assistant for answering on-screen questions.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

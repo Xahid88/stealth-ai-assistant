@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Stealth Agent</h2>
+      <div id="statusIndicator" class="status-dot"></div>
+    </div>
+
+    <div class="setting-group">
+      <label>Gemini API Key</label>
+      <input type="password" id="apiKey" placeholder="AIzaSy...">
+    </div>
+
+    <div class="setting-group row">
+      <span>Enable Assistant</span>
+      <label class="switch">
+        <input type="checkbox" id="enableAgent">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="setting-group row">
+      <span>Auto-Fill Blanks</span>
+      <label class="switch">
+        <input type="checkbox" id="autoFill">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="setting-group row">
+      <span>Auto-Submit Form</span>
+      <label class="switch">
+        <input type="checkbox" id="autoSubmit">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="setting-group">
+      <label>Start Delay (Seconds)</label>
+      <input type="number" id="startDelay" value="0" min="0">
+      <p class="help-text">Waits this long before scanning the screen.</p>
+    </div>
+
+    <button id="saveBtn">Save Settings</button>
+    <div id="saveMsg" class="hidden">Settings Saved!</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
